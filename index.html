@@ -1103,7 +1103,7 @@
         cell.className = "cal-day";
         cell.textContent = d;
 
-        if (key >= startKey && key <= todayKey && !(state.lastResetDate === key && key === todayKey)) {
+        if (key >= startKey && key < todayKey) {
           cell.classList.add("is-clean");
         }
         if (isWarnDate(dObj)) cell.classList.add("is-warn");
